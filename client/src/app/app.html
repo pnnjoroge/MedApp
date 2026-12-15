@@ -1,0 +1,39 @@
+<div class="min-h-screen bg-white text-slate-800 font-sans antialiased flex flex-col">
+
+<!-- Header Bar -->
+  <div class="px-4 sm:px-6 pt-4">
+    <header class="sticky top-4 z-50 bg-white/95 backdrop-blur-sm rounded-2xl border-2 border-blue-200 shadow-sm px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <a routerLink="/" class="text-2xl font-bold text-blue-900 cursor-pointer">
+        Medi<span class="text-sky-500">App</span><span class="text-red-600">+</span>
+      </a>
+      <nav>
+        <ul class="flex flex-wrap justify-center items-center gap-6">
+          <li><a routerLink="/home" class="font-medium text-blue-900 hover:text-blue-600 transition-colors finger-pointer">Home</a></li>
+          <li><a routerLink="/about" class="font-medium text-blue-900 hover:text-blue-600 transition-colors finger-pointer">About</a></li>
+          <li><a routerLink="/records" class="font-medium text-blue-900 hover:text-blue-600 transition-colors finger-pointer">Records</a></li>
+          <li>
+            <a routerLink="/intake" class="bg-blue-50 border-2 border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-semibold px-4 py-1.5 rounded-lg transition-colors cursor-pointer">
+              Patient Intake
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <!--Page Content -->
+  <main class="flex-grow">
+    <router-outlet />
+</main>
+<br>
+<br>
+<br>
+<br>
+  <!-- Footer Bar -->
+  <div class="px-4 sm:px-6 pb-4">
+    <footer class="bg-blue-950 text-blue-200 text-center py-6 text-sm rounded-2xl border-2 border-blue-800 shadow-sm">
+      <p>&copy; 2026 MediApp. All rights reserved; Educational Purposes Only</p>
+    </footer>
+  </div>
+
+</div>

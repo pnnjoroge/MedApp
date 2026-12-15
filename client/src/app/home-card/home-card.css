@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --cyan-blue: #06b6d4;
+  --sky-blue: #0284c7;
+  --indigo-blue: #4f46e5;
+
+  --blue-vertical-gradient: linear-gradient(
+    180deg,
+    var(--cyan-blue) 0%,
+    var(--sky-blue) 50%,
+    var(--indigo-blue) 100%
+  );
+}
+
+.blue-gradient-card {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#082f49, #082f49) padding-box,
+    var(--blue-vertical-gradient) border-box;
+}
