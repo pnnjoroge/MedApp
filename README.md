@@ -1,12 +1,12 @@
 # Patient Management App
 ### An Angular application for managing active patient intake, records, admission details, and room assignments, backed by an Node.js, Express and MongoDB API.
 
-## Tech Stack
+## 🛠️Tech Stack
 #### •	Frontend: Angular (standalone components, signals), Tailwind CSS, RxJS
 #### •	Backend: Node.js, Express
 #### •	Database: MongoDB (patient collection)
 
-## Features
+## ✨Features
 #### •	Patient onboarding: add a patient with intake number, name, age, date of birth (MM/DD/YYYY), illness, and drug prescription. The Add button stays disabled until the form is valid.
 #### •	All patient records: list every active patient with a total count.
 #### •	Individual patient record: view a patient's details and update their admission information (illness and prescription).
